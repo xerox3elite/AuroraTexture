@@ -1,0 +1,9 @@
+# AuroraTextures 0.1 alpha - Dépendances Python
+
+# Pillow pour la manipulation des images
+Pillow>=10.0.0
+
+# requests pour télécharger des fichiers (utile pour récupérer des assets en ligne)
+requests>=2.31.0
+
+PySide6>=6.7.0
