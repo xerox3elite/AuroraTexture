@@ -1,17 +1,19 @@
 """
-AuroraTextures 0.2 beta
-Point d'entrée principal
+AuroraTexture 1.0 – Galaxie Edition
+Point d'entrée de l'application
 """
 
 import sys
-from gui.app import AuroraMainWindow
 from PySide6.QtWidgets import QApplication
+from gui.app import AuroraApp
+
 
 def main():
     app = QApplication(sys.argv)
-    window = AuroraMainWindow()
-    window.show()
+    win = AuroraApp()
+    win.show()
     sys.exit(app.exec())
+
 
 if __name__ == "__main__":
     main()
