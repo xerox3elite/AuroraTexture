@@ -35,7 +35,7 @@ from core import editor
 from core import gradients
 from core import outline
 from core import exporter
-from core.logger import log_error
+from core.logger import logger
 
 
 class AuroraApp(QMainWindow):
